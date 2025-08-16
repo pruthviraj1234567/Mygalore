@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - MyStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <h1>Gifts Galore</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="int.html">Products</a></li>
+                    <li><a href="details.html">About</a></li>
+                    <li><a href="account.html">Contact</a></li>
+                    <li><a href="account.ht">Account</a></li>
+                </ul>
+            </nav>
+            <img src="/imagess/logo.avif" width="30px" height="30px">
+        </div>
+    </div>
+
+    <!-- Account Page -->
+    <div class="account-page">
+        <div class="container">
+            <div class="row">
+                <div class="col-2">
+                    <img src="/imagess/ourbig.webp" width="100%">
+                </div>
+                <div class="col-2">
+                    <div class="form-container">
+                        <div class="form-btn">
+                            <span onclick="login()">Login</span>
+                            <span onclick="register()">Register</span>
+                            <hr id="Indicator">
+                        </div>
+
+                        <form id="LoginForm">
+                            <input type="text" placeholder="Username">
+                            <input type="password" placeholder="Password">
+                            <button type="submit" class="btn">Login</button>
+                            <a href="#">Forgot Password?</a>
+                        </form>
+
+                        <form id="RegForm">
+                            <input type="text" placeholder="Username">
+                            <input type="email" placeholder="E-Mail">
+                            <input type="password" placeholder="Password">
+                            <button type="submit" class="btn">Register</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer1">
+                    <h3>EXPLORE US</h3>
+                    <p>Get the first trial for free</p>
+                </div>
+                <div class="footer2">
+                    <p>Our purpose is to impress every type of customer with attractive materials ready for them.</p>
+                </div>
+                <div class="footer3">
+                    <h3>CONTACT US</h3>
+                    <ul>
+                        <li>LinkedIn</li>
+                        <li>Instagram</li>
+                        <li>Email</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- JavaScript for Form Toggle -->
+    <script>
+        var LoginForm = document.getElementById("LoginForm");
+        var RegForm = document.getElementById("RegForm");
+        var Indicator = document.getElementById("Indicator");
+
+        function register() {
+            LoginForm.style.opacity = "0";
+            LoginForm.style.zIndex = "0";
+            RegForm.style.opacity = "1";
+            RegForm.style.zIndex = "1";
+            Indicator.style.transform = "translateX(100px)";
+        }
+
+        function login() {
+            LoginForm.style.opacity = "1";
+            LoginForm.style.zIndex = "1";
+            RegForm.style.opacity = "0";
+            RegForm.style.zIndex = "0";
+            Indicator.style.transform = "translateX(0px)";
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,688 @@
+*{
+    margin:0;
+    padding: 0;
+    
+}
+.navbar{
+    background-color: #02042a;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+nav{
+    flex: 1;
+    text-align: right;
+    background-color: #02042a;
+}
+nav ul{
+    display: inline-block;
+    list-style-type: none;
+    background-color: #02042a;
+
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+    background-color: #02042a;
+}
+a{
+    text-decoration: none;
+    color: #fff;
+    
+}
+p{
+    color:#fff;
+}
+.container{
+    max-width: 1300px;
+    margin: auto;
+    padding-left: 25px;
+    padding-right: 25px;
+    background-color: #02042a;
+
+}
+h1{
+    font: 400 50px/1.3 'Lobster Two', Helvetica, sans-serif;
+    color: #2b2b2b;
+    text-shadow: 1px 1px 0px #ededed, 1px 1px 0px rgba(0,0,0,0.15);
+  }
+ /* Slide-in animation */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-100px); /* Start from the left side */
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0); /* End at the original position */
+    }
+}
+h2{
+    color: #fff;
+}
+
+
+.row {
+    display: flex;
+    align-items: center; /* Vertically align the content */
+    justify-content: space-between; /* Space between columns */
+    margin-top: 30px;
+}
+
+.col-1 {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* Vertically center text in col-1 */
+}
+
+.col-1 h2, .col-1 p {
+    animation: slideIn 1s ease-out;  /* Apply the animation */
+}
+
+.col-1 h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;  /* Adjust the size */
+    margin-bottom: 10px;
+}
+
+.col-1 p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.col-2 {
+    flex: 1;
+    padding: 20px;
+}
+
+.image-container {
+    flex: 1;
+    text-align: right;  /* Align the image to the right */
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+}
+.btn{
+    display: inline-block;
+    color: #fff;
+    background-color: #ff523b;
+    padding: 8px 30px;
+    margin: 30px 0;
+    border-radius: 30px;
+    width: 120px;
+    transition: background-color  0.5s;
+}
+.btn:hover{
+    background-color: #563434;
+}
+
+/* featured */
+
+.categories {
+    background-color: white; /* Background color */
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+.smallcontainer {
+    max-width: 1080px;
+    margin: auto;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+/* For Col-3 */
+.col-3 {
+    flex-basis: 30%;
+    min-width: 250px;
+    margin-bottom: 30px;
+    display: inline-block;
+    text-align: center; /* Center-aligns images */
+}
+
+.col-3 img {
+    width: 100%; /* Images fill the column size */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* For Col-4 (Second row images) */
+.smallcontainer {
+    max-width: 1080px;
+    margin: auto;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Adds space between columns */
+}
+
+.col-4 {
+    flex-basis: 45%; /* The column width is 45% */
+    min-width: 250px;
+    margin-bottom: 30px;
+    text-align: center; /* Center-aligns images and text */
+    transition: transform 0.5s;
+}
+
+.col-4 img {
+    width: 100%; /* Image fills the width of the column */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.col-4 h4 {
+   
+    font-size: 18px;
+}
+
+.col-4 p {
+    padding: 0px;
+    font-size: 16px;
+    color: #333;
+}
+.title{
+    text-align: center;
+    margin: 0 auto 120px;
+    position: relative;
+    line-height: 60px;
+    color: #555;
+    font-size: xx-large;
+}
+.title::after{
+    content: '';
+    background: #ff523b;
+    width: 80px;
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.col-4:hover {
+    transform: scale(1.05); /* Slightly increases size on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Enhances shadow for better effect */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition */
+}
+.offer{
+    background: #fce4ec;margin-top: 80px;
+    padding: 30px 0;
+}
+.col-2 .offer img{
+    padding: 50px;
+
+}
+small{
+    color:#555;
+    padding: 10px;
+    margin-top: 10px;
+    
+}
+p{
+    color:green;
+}
+/* -------testimunial------- */
+.testimunial {
+    padding-top: 100px;
+    background: #f8f8f8; /* Light gray background */
+}
+
+.testimunial .row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px; /* Adds space between the boxes */
+}
+
+.testimunial .col-3 {
+    flex-basis: 30%; /* Each box takes up 30% width */
+    min-width: 250px; /* Prevents them from getting too small */
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+.testimunial .col-3:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.testimunial .col-3 img {
+    width: 80px; /* Adjust image size */
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 10px auto;
+}
+
+.testimunial .col-3 p {
+    font-size: 16px;
+    color: #555;
+    margin: 10px 0;
+}
+
+.testimunial .col-3 h3 {
+    font-size: 18px;
+    color: #333;
+    margin-top: 10px;
+}
+
+.rating {
+    display: flex;
+    justify-content: center;
+    gap: 5px; /* Spaces out stars */
+    margin-top: 10px;
+}
+
+.rating i {
+    color: #ff523b;
+    font-size: 18px;
+}
+
+/* Responsive fix for smaller screens */
+@media (max-width: 768px) {
+    .testimunial .row {
+        flex-direction: column; /* Stacks boxes on smaller screens */
+    }
+    .testimunial .col-3 {
+        flex-basis: 100%;
+    }
+}
+/* -------brands------- */
+
+.brands{
+    margin: 100px auto;
+}
+.col-5{
+    width: 160px;
+}
+.col-5 img{
+    width: 100%;
+    cursor: pointer;
+    filter: grayscale(100%);
+}
+.col-5 img:hover{
+    filter: grayscale(0%);
+}
+/* ------footer------- */
+.footer {
+    background-color: #8EC5FC;
+background-image: linear-gradient(62deg, #8EC5FC 0%, #E0C3FC 100%);
+ /* Dark background for a premium look */
+    color: #fff;
+    padding: 50px 0;
+}
+
+.footer .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.footer .row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    text-align: left;
+
+
+}
+
+.footer1, .footer2, .footer3 {
+    flex-basis: 30%; /* Each section takes 30% width */
+    min-width: 250px;
+    padding: 10px;
+    background-color: #8EC5FC;
+background-image: linear-gradient(62deg, #8EC5FC 0%, #E0C3FC 100%);
+
+}
+
+.footer1 h3, .footer3 h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #ff523b; /* Highlighted heading color */
+}
+
+.footer1 p, .footer2 p {
+    font-size: 16px;
+    color: black; /* Lighter text for better readability */
+}
+
+.footer3 ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer3 ul li {
+    font-size: 16px;
+    margin: 8px 0;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.footer3 ul li:hover {
+    color: #ff523b; /* Highlight effect on hover */
+    transform: translateX(5px);
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer .row {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer1, .footer2, .footer3 {
+        flex-basis: 100%;
+    }
+}
+.menu-icon{
+    width:28px;
+    margin-left: 20px;
+    display :none;
+}
+/* ---------media query for the menu------- */
+@media  only screen and (max-width: 800px) {
+    nav ul{
+        position: absolute;
+        top: 70;
+        left: 0;
+        background: #333;
+        width: 100%;
+        
+
+    }
+    nav ul li{
+        display: block;
+        margin-right: 50px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+
+    }
+    nav ul li a{
+        color: #fff;
+    }
+    .menu-icon{
+        display: block;
+        cursor: pointer;
+    }
+}
+
+
+/* -----ALL PRODUCTS------ */
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+    background-color: #02042a;
+}
+
+nav ul li a {
+    position: relative;
+    text-decoration: none; /* Removes default underline */
+    color: white; /* Ensures visibility */
+    display: inline-block;
+    padding: 5px 0; /* Adds spacing for better hover effect */
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background: darkblue;
+    left: 50%;
+    bottom: -2px;
+    transform: translateX(-50%);
+    transition: width 0.3s ease-in-out;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+
+.navbar img {
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+.navbar img:hover {
+    transform: scale(1.1);
+}
+h2{
+    color: #555;
+}
+select{
+    border: 1px solid #ff523b;
+    padding: 5px;
+}
+select:focus{
+    outline: none;
+}
+.page-btn{
+    margin: 0 auto 80px;
+}
+.page-btn span{
+    display: inline-block;
+    border: 1px solid #ff523b;
+    margin-left: 10px;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    cursor: pointer;
+}
+.page-btn span:hover{
+    background: #ff523b;
+    color: #fff;
+
+}
+/* -----single prduct details----- */
+.single-product{
+    margin-top: 80px;
+}
+.single-product .col-2 img{
+    padding: 0;
+
+}
+.single-product .col-2{
+    padding: 20;
+}
+.single-product h4{
+    margin: 20px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+.single-product select{
+    display: block;
+    padding: 10px;
+    margin-top: 20px;
+}
+.single-product input{
+    width: 50px;
+    height: 40px;
+    font-size: 20px;
+    margin-right: 10px;
+    border:1px solid #ff523b
+}
+input:focus{
+    outline: none;
+}
+.single-product .fa{
+color: #ff523b;
+margin-left: 10px;
+
+}
+/* -------card items-------- */
+
+.cart-page{
+    margin-top: 80px auto;
+
+}
+table{
+width: 100%;
+border-collapse: collapse;
+}
+.card-page{
+    margin-top: 80px auto; 
+
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.cart-info{
+    display: flex;
+    flex-wrap: wrap;
+}
+th{
+    text-align: left;
+    padding: 5px;
+    color: #fff;
+    background: #ff523b;
+    font-weight: normal;
+}
+td{
+    padding: 10px 5px;
+}
+td input{
+    width: 40px;
+    height: 30px;
+    padding: 5px;
+}
+td a{
+    color: #ff523b;
+
+}
+td img{
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+
+}
+.total-price{
+    display: flex;
+    justify-content: flex-end;
+}
+.total-price table{
+    border-top: 3px solid #ff523b;
+    width: 100%;
+    max-width: 370px;
+}
+td:last-child{
+    text-align: right;
+}
+th:last-child{
+    text-align: right;
+}
+.cart-info p{
+    display: none;
+}
+/* ------account-page------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.account-page {
+    padding: 50px 0;
+    background: #02042a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form-container {
+    background: #fff;
+    width: 300px;
+    height: 400px;
+    position: relative;
+    text-align: center;
+    padding: 20px;
+    margin: auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.form-btn {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.form-btn span {
+    font-weight: bold;
+    padding: 10px 20px;
+    color: #555;
+}
+
+#Indicator {
+    width: 100px;
+    height: 3px;
+    background: #ff523b;
+    position: absolute;
+    bottom: 60px;
+    left: 0;
+    transition: transform 0.5s ease-in-out;
+}
+
+.form-container form {
+    position: absolute;
+    width: 100%;
+    transition: opacity 0.5s ease-in-out;
+}
+
+#LoginForm {
+    opacity: 1;
+    z-index: 1;
+}
+
+#RegForm {
+    opacity: 0;
+    z-index: 0;
+}
+
+form input {
+    width: 100%;
+    height: 40px;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.btn {
+    width: 100%;
+    background: #ff523b;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+form a {
+    font-size: 12px;
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+}
